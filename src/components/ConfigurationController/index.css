@@ -1,0 +1,61 @@
+/* Write your CSS here */
+.layout {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #475569;
+}
+
+@media screen and (min-width: 768px) {
+  .layout {
+    align-items: center;
+  }
+}
+
+.layout1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 80%;
+  max-width: 550px;
+}
+
+@media screen and (min-width: 768px) {
+  .layout1 {
+    max-width: 1140px;
+  }
+}
+
+.head1 {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 32px;
+  font-weight: 600;
+}
+
+@media screen and (min-width: 768px) {
+  .head1 {
+    font-size: 48px;
+  }
+}
+
+.input-con {
+  display: flex;
+  flex-direction: column;
+}
+
+.label {
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 600;
+  margin-left: 12px;
+}
+
+.input-con1 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
